@@ -1,0 +1,23 @@
+{
+ "social_profile": {
+  "social_id": "5622bdad-f709-f230-287f-2391fe1383b7",
+  "nickname": "public_trader_2",
+  "follower_count": 275,
+  "following_count": 3,
+  "posts_count": 0,
+  "profile_image_path": "",
+  "description": "",
+  "pending_profile_image_path": "",
+  "blocked": false,
+  "joined_at": "2025-10-09",
+  "profile_view_count": 58786,
+  "top_categories": [
+   "Sports",
+   "Crypto"
+  ]
+ },
+ "inner_circle": {
+  "enabled": true,
+  "viewer_status": "none"
+ }
+}

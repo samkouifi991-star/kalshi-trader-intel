@@ -1,0 +1,76 @@
+{
+ "visibility_state": "visible",
+ "cursor": "EhIKEAcj5gzkkYsmAmNd_aXaax8aCwjXj8zVBhC4zYdLIAE",
+ "trades": [
+  {
+   "trade_id": "0723e626-b439-84c0-44c7-f7ea78f4e6e5",
+   "market_id": "a90d6281-8bb7-48dc-8c1d-98ad703af87d",
+   "ticker": "KXBTC15M-26SEP221915-15",
+   "price": 90,
+   "price_dollars": "0.9070",
+   "count": 454,
+   "count_fp": "454.95",
+   "taker_side": "yes",
+   "taker_action": "sell",
+   "maker_nickname": "",
+   "taker_nickname": "public_trader_2",
+   "create_date": "2026-09-22T23:05:41.771421Z"
+  },
+  {
+   "trade_id": "0723e626-8799-8702-4dc3-c26ff1ff6b44",
+   "market_id": "a90d6281-8bb7-48dc-8c1d-98ad703af87d",
+   "ticker": "KXBTC15M-26SEP221915-15",
+   "price": 90,
+   "price_dollars": "0.9070",
+   "count": 329,
+   "count_fp": "329.11",
+   "taker_side": "yes",
+   "taker_action": "sell",
+   "maker_nickname": "",
+   "taker_nickname": "public_trader_2",
+   "create_date": "2026-09-22T23:05:41.771421Z"
+  },
+  {
+   "trade_id": "0723e626-8381-8d64-5302-31ac924b0918",
+   "market_id": "a90d6281-8bb7-48dc-8c1d-98ad703af87d",
+   "ticker": "KXBTC15M-26SEP221915-15",
+   "price": 90,
+   "price_dollars": "0.9070",
+   "count": 100,
+   "count_fp": "100.23",
+   "taker_side": "yes",
+   "taker_action": "sell",
+   "maker_nickname": "",
+   "taker_nickname": "public_trader_2",
+   "create_date": "2026-09-22T23:05:41.771421Z"
+  },
+  {
+   "trade_id": "0723e626-8381-888a-6d35-c44b30c1eb56",
+   "market_id": "a90d6281-8bb7-48dc-8c1d-98ad703af87d",
+   "ticker": "KXBTC15M-26SEP221915-15",
+   "price": 90,
+   "price_dollars": "0.9070",
+   "count": 0,
+   "count_fp": "0.01",
+   "taker_side": "yes",
+   "taker_action": "sell",
+   "maker_nickname": "",
+   "taker_nickname": "public_trader_2",
+   "create_date": "2026-09-22T23:05:41.771421Z"
+  },
+  {
+   "trade_id": "0723e626-8381-86c8-50de-ba95d7cb7cd9",
+   "market_id": "a90d6281-8bb7-48dc-8c1d-98ad703af87d",
+   "ticker": "KXBTC15M-26SEP221915-15",
+   "price": 90,
+   "price_dollars": "0.9070",
+   "count": 10,
+   "count_fp": "10.00",
+   "taker_side": "yes",
+   "taker_action": "sell",
+   "maker_nickname": "",
+   "taker_nickname": "public_trader_2",
+   "create_date": "2026-09-22T23:05:41.771421Z"
+  }
+ ]
+}

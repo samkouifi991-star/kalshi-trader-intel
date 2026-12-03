@@ -1,0 +1,28 @@
+{
+ "rank_list": [
+  {
+   "nickname": "leader_1",
+   "social_id": "",
+   "profile_image_path": "",
+   "value": 8237927,
+   "rank": 1,
+   "is_anonymous": false
+  },
+  {
+   "nickname": "leader_2",
+   "social_id": "",
+   "profile_image_path": "",
+   "value": 6537863,
+   "rank": 2,
+   "is_anonymous": false
+  },
+  {
+   "nickname": "leader_3",
+   "social_id": "",
+   "profile_image_path": "",
+   "value": 6271293.5,
+   "rank": 3,
+   "is_anonymous": false
+  }
+ ]
+}
